@@ -1,0 +1,21 @@
+{
+  "name": "esgstuff",
+  "version": "1.0.0",
+  "description": "Self-hosted carbon accounting, report assurance, target tracking, and portable emissions ledger.",
+  "license": "MIT",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "install": "node -e \"console.log('ESGStuff uses Node.js built-ins only; nothing to install.')\"",
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "typecheck": "node --check server/config.js && node --check server/domain.js && node --check server/store.js && node --check server/routes.js && node --check server/index.js && node --check public/app.js && node --check scripts/lint.js && node --check scripts/build.js && node --check scripts/secret-scan.js && node --check tests/domain.test.js && node --check tests/store.test.js && node --check tests/api.test.js && node --check tests/ui.test.js",
+    "lint": "node scripts/lint.js",
+    "test": "node --test --test-reporter=spec",
+    "build": "npm run typecheck && npm run lint && node scripts/build.js",
+    "secret-scan": "node scripts/secret-scan.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

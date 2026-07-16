@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#12352d">
+    <meta name="description" content="ESGStuff is a self-hosted, auditable carbon accounting ledger.">
+    <title>ESGStuff — auditable carbon accounting</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">E</span>
+          <div><strong>ESGStuff</strong><small>Carbon ledger</small></div>
+        </div>
+        <nav id="nav">
+          <button class="nav-item active" data-view="dashboard"><span aria-hidden="true">⌁</span> Overview</button>
+          <button class="nav-item" data-view="activities"><span aria-hidden="true">≡</span> Inventory</button>
+          <button class="nav-item" data-view="periods"><span aria-hidden="true">▣</span> Reports</button>
+          <button class="nav-item" data-view="factors"><span aria-hidden="true">ƒ</span> Factors</button>
+          <button class="nav-item" data-view="boundary"><span aria-hidden="true">◎</span> Boundary</button>
+          <button class="nav-item" data-view="suppliers"><span aria-hidden="true">◇</span> Suppliers</button>
+          <button class="nav-item" data-view="targets"><span aria-hidden="true">↗</span> Targets</button>
+          <button class="nav-item" data-view="audit"><span aria-hidden="true">◷</span> Audit trail</button>
+          <button class="nav-item" data-view="settings"><span aria-hidden="true">⚙</span> Settings</button>
+        </nav>
+        <div class="sidebar-note">
+          <span class="signal"></span>
+          <div><strong>Local & portable</strong><small>No external services</small></div>
+        </div>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <button class="mobile-nav" id="mobile-nav" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+          <div class="workspace-name"><small>Workspace</small><strong id="workspace-name">Loading…</strong></div>
+          <div class="header-actions">
+            <label class="actor-picker">Acting as <select id="actor-select" aria-label="Acting as"></select></label>
+            <span id="role-chip" class="role-chip">—</span>
+          </div>
+        </header>
+        <main id="main" tabindex="-1">
+          <div class="loading-state" role="status"><span class="spinner"></span><strong>Opening the emissions ledger…</strong></div>
+        </main>
+      </div>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
